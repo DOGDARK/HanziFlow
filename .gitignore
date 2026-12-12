@@ -1,0 +1,70 @@
+# Ignore everything by default
+/*
+
+# Root files
+!/.gitignore
+!/README.md
+
+# Project documentation
+!/docs/
+!/models/
+
+# Ignore files inside docs by default
+/docs/**/*
+!/docs/**/
+
+# Allowed documentation formats
+!/docs/**/*.md
+!/docs/**/*.docx
+!/docs/**/*.png
+!/docs/**/*.jpg
+!/docs/**/*.jpeg
+!/docs/**/*.pdf
+
+# HTML prototype
+!/docs/design/ui/index.html
+
+# Editable diagrams
+/models/*
+!/models/*.drawio
+!/models/*.mdj
+!/models/*.puml
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+__MACOSX/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary Office files
+~$*
+.~lock.*
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.log
+
+# Dependencies and environment
+node_modules/
+.env
+.env.*

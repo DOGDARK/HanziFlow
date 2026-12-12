@@ -1,0 +1,288 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="hanziflow-bp01" name="BP-01 Study vocabulary and practise for HSK">
+    <mxGraphModel page="1" pageScale="1" pageWidth="1200" pageHeight="1410" grid="1" gridSize="10">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="BP-01 Study vocabulary and practise for HSK" style="text;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#233650;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="25" y="8" width="925" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-0" value="" style="rounded=1;arcSize=1;fillColor=#f1f7f3;strokeColor=#79a18b;" vertex="1" parent="1">
+          <mxGeometry x="25" y="52" width="340" height="1322" as="geometry" />
+        </mxCell>
+        <mxCell id="header-0" value="Learner" style="rounded=1;arcSize=4;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=18;fontStyle=1;fontColor=#233650;" vertex="1" parent="1">
+          <mxGeometry x="25" y="52" width="340" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-1" value="" style="rounded=1;arcSize=1;fillColor=#f0f5fc;strokeColor=#7696bf;" vertex="1" parent="1">
+          <mxGeometry x="365" y="52" width="475" height="1322" as="geometry" />
+        </mxCell>
+        <mxCell id="header-1" value="HanziFlow" style="rounded=1;arcSize=4;fillColor=#e1ecf9;strokeColor=#7696bf;fontSize=18;fontStyle=1;fontColor=#233650;" vertex="1" parent="1">
+          <mxGeometry x="365" y="52" width="475" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-2" value="" style="rounded=1;arcSize=1;fillColor=#f9f5ed;strokeColor=#b39151;" vertex="1" parent="1">
+          <mxGeometry x="840" y="52" width="335" height="1322" as="geometry" />
+        </mxCell>
+        <mxCell id="header-2" value="Telegram" style="rounded=1;arcSize=4;fillColor=#f7e9d2;strokeColor=#b39151;fontSize=18;fontStyle=1;fontColor=#233650;" vertex="1" parent="1">
+          <mxGeometry x="840" y="52" width="335" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="Start" style="rounded=1;arcSize=50;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="158" y="108" width="90" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="search" value="Look up a word" style="rounded=1;arcSize=16;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="106" y="164" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="display" value="Show entry and&lt;br&gt;available examples" style="rounded=1;arcSize=16;fillColor=#e1ecf9;strokeColor=#7696bf;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="481" y="164" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="save-choice" value="Save this&lt;br&gt;word?" style="rhombus;fillColor=#fffdf7;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="120" y="243" width="166" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="save-word" value="Save to a personal set" style="rounded=1;arcSize=16;fillColor=#e1ecf9;strokeColor=#7696bf;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="481" y="249" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="select-set" value="Choose a set&lt;br&gt;and practice mode" style="rounded=1;arcSize=16;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="106" y="329" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="study" value="Practise vocabulary" style="rounded=1;arcSize=16;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="106" y="409" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="save-study" value="Save answers and&lt;br&gt;practice progress" style="rounded=1;arcSize=16;fillColor=#e1ecf9;strokeColor=#7696bf;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="481" y="409" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="paper-choice" value="Try an HSK&lt;br&gt;paper?" style="rhombus;fillColor=#fffdf7;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="120" y="488" width="166" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="select-paper" value="Choose level, skill&lt;br&gt;and paper" style="rounded=1;arcSize=16;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="106" y="579" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="access" value="Paper&lt;br&gt;accessible?" style="rhombus;fillColor=#fffdf7;strokeColor=#7696bf;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="495" y="573" width="166" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="paywall" value="Show Plus offer" style="rounded=1;arcSize=16;fillColor=#e1ecf9;strokeColor=#7696bf;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="481" y="659" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="buy-choice" value="Continue&lt;br&gt;with Plus?" style="rhombus;fillColor=#fffdf7;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="120" y="653" width="166" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="order" value="Check Telegram link&lt;br&gt;and create order" style="rounded=1;arcSize=16;fillColor=#e1ecf9;strokeColor=#7696bf;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="481" y="742" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="checkout" value="Show Stars checkout" style="rounded=1;arcSize=16;fillColor=#f7e9d2;strokeColor=#b39151;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="911" y="742" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" value="Confirm or cancel&lt;br&gt;Stars payment" style="rounded=1;arcSize=16;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="106" y="827" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="result" value="Send payment outcome" style="rounded=1;arcSize=16;fillColor=#f7e9d2;strokeColor=#b39151;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="911" y="905" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="confirmed" value="Payment&lt;br&gt;verified?" style="rhombus;fillColor=#fffdf7;strokeColor=#7696bf;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="495" y="899" width="166" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="unpaid" value="Return to paper list" style="rounded=1;arcSize=16;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="106" y="982" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="entitlement" value="Grant Plus for&lt;br&gt;the paid period" style="rounded=1;arcSize=16;fillColor=#e1ecf9;strokeColor=#7696bf;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="481" y="982" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="open-paper" value="Open selected paper" style="rounded=1;arcSize=16;fillColor=#e1ecf9;strokeColor=#7696bf;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="481" y="1056" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="answer" value="Answer questions&lt;br&gt;or pause the paper" style="rounded=1;arcSize=16;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="106" y="1056" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="feedback" value="Save answers and show&lt;br&gt;available feedback" style="rounded=1;arcSize=16;fillColor=#e1ecf9;strokeColor=#7696bf;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="481" y="1134" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="progress" value="Review learning progress" style="rounded=1;arcSize=16;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="106" y="1224" width="194" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="End" style="rounded=1;arcSize=50;fillColor=#e0eee4;strokeColor=#79a18b;fontSize=16;fontColor=#233650;html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="158" y="1303" width="90" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="start" target="search" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="search" target="display" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="display" target="save-choice" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="578" y="231" />
+              <mxPoint x="203" y="231" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-4" edge="1" parent="1" source="save-choice" target="save-word" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="branch-4" value="Yes" style="text;html=1;fillColor=#ffffff;strokeColor=none;align=center;verticalAlign=middle;fontColor=#233650;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="355.3" y="255" width="31.4" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" edge="1" parent="1" source="save-choice" target="select-set" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="branch-5" value="No" style="text;html=1;fillColor=#ffffff;strokeColor=none;align=center;verticalAlign=middle;fontColor=#233650;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="210.2" y="308" width="23.6" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" edge="1" parent="1" source="save-word" target="select-set" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="578" y="355" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-7" edge="1" parent="1" source="select-set" target="study" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" edge="1" parent="1" source="study" target="save-study" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" edge="1" parent="1" source="save-study" target="paper-choice" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="578" y="480" />
+              <mxPoint x="203" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-10" edge="1" parent="1" source="paper-choice" target="progress" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="44" y="520" />
+              <mxPoint x="44" y="1250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch-10" value="No" style="text;html=1;fillColor=#ffffff;strokeColor=none;align=center;verticalAlign=middle;fontColor=#233650;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="83.2" y="501" width="23.6" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-11" edge="1" parent="1" source="paper-choice" target="select-paper" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="branch-11" value="Yes" style="text;html=1;fillColor=#ffffff;strokeColor=none;align=center;verticalAlign=middle;fontColor=#233650;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="208.3" y="555" width="31.4" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-12" edge="1" parent="1" source="select-paper" target="access" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-13" edge="1" parent="1" source="access" target="open-paper" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=1;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="773" y="605" />
+              <mxPoint x="773" y="1082" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch-13" value="Yes" style="text;html=1;fillColor=#ffffff;strokeColor=none;align=center;verticalAlign=middle;fontColor=#233650;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="686.3" y="586" width="31.4" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-14" edge="1" parent="1" source="access" target="paywall" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="branch-14" value="No" style="text;html=1;fillColor=#ffffff;strokeColor=none;align=center;verticalAlign=middle;fontColor=#233650;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="586.2" y="641" width="23.6" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-15" edge="1" parent="1" source="paywall" target="buy-choice" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-16" edge="1" parent="1" source="buy-choice" target="select-paper" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="97" y="685" />
+              <mxPoint x="97" y="605" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch-16" value="Free paper" style="text;html=1;fillColor=#ffffff;strokeColor=none;align=center;verticalAlign=middle;fontColor=#233650;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="107" y="633" width="86" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-17" edge="1" parent="1" source="buy-choice" target="order" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="203" y="768" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch-17" value="Plus" style="text;html=1;fillColor=#ffffff;strokeColor=none;align=center;verticalAlign=middle;fontColor=#233650;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="201.4" y="724" width="39.2" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-18" edge="1" parent="1" source="order" target="checkout" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=1;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-19" edge="1" parent="1" source="checkout" target="payment" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1008" y="810" />
+              <mxPoint x="203" y="810" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-20" edge="1" parent="1" source="payment" target="result" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="203" y="893" />
+              <mxPoint x="1008" y="893" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-21" edge="1" parent="1" source="result" target="confirmed" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-22" edge="1" parent="1" source="confirmed" target="unpaid" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0;exitY=0.5;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="203" y="931" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch-22" value="No" style="text;html=1;fillColor=#ffffff;strokeColor=none;align=center;verticalAlign=middle;fontColor=#233650;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="381.2" y="912" width="23.6" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-23" edge="1" parent="1" source="unpaid" target="select-paper" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="1008" />
+              <mxPoint x="70" y="605" />
+              <mxPoint x="97" y="605" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-24" edge="1" parent="1" source="confirmed" target="entitlement" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="branch-24" value="Yes" style="text;html=1;fillColor=#ffffff;strokeColor=none;align=center;verticalAlign=middle;fontColor=#233650;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="583.3" y="961" width="31.4" height="17" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-25" edge="1" parent="1" source="entitlement" target="open-paper" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-26" edge="1" parent="1" source="open-paper" target="answer" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-27" edge="1" parent="1" source="answer" target="feedback" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="203" y="1160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-28" edge="1" parent="1" source="feedback" target="progress" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="578" y="1250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-29" edge="1" parent="1" source="progress" target="end" style="endArrow=block;endFill=1;rounded=0;jumpStyle=gap;jumpSize=8;strokeColor=#576f88;strokeWidth=1.7;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="A paper is accessible when it is free or covered by an active Plus subscription." style="text;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;fillColor=none;strokeColor=none;fontFamily=Arial;fontColor=#233650;fontSize=14;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="25" y="1380" width="1090" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
