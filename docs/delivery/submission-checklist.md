@@ -11,6 +11,7 @@ Tick a file once you have confirmed it on GitHub. An empty box means the upload 
 - [✅] [docs/analysis/business-process.png](../analysis/business-process.png)
 - [✅] [models/business-process.drawio](../../models/business-process.drawio)
 - [✅] [docs/delivery/submission-checklist.md](submission-checklist.md)
+- [✅] [docs/glossary.md](../glossary.md)
 
 ## Aleksandr Fateev · User Researcher
 
@@ -31,6 +32,9 @@ Tick a file once you have confirmed it on GitHub. An empty box means the upload 
 
 - [✅] [docs/planning/HanziFlow-Planning-Tasks.docx](../planning/HanziFlow-Planning-Tasks.docx)
 - [✅] [docs/analysis/competitor-analysis.md](../analysis/competitor-analysis.md)
+- [✅] [docs/analysis/domain-model.md](../analysis/domain-model.md)
+- [✅] [docs/analysis/domain-model.svg](../analysis/domain-model.svg)
+- [✅] [models/domain-model.drawio](../../models/domain-model.drawio)
 
 ## Anna Nikitenko · Product & UI/UX Designer
 
@@ -47,15 +51,24 @@ Tick a file once you have confirmed it on GitHub. An empty box means the upload 
 - [✅] [docs/analysis/use-case-spec-UC-09.md](../analysis/use-case-spec-UC-09.md)
 - [✅] [docs/analysis/use-case-spec-UC-10.md](../analysis/use-case-spec-UC-10.md)
 - [✅] [docs/design/ui/index.html](../design/ui/index.html)
+- [✅] [docs/analysis/behavior-models.md](../analysis/behavior-models.md)
+- [✅] [docs/analysis/practice-paper-state.svg](../analysis/practice-paper-state.svg)
+- [✅] [docs/analysis/plus-checkout-sequence.svg](../analysis/plus-checkout-sequence.svg)
+- [✅] [models/practice-paper-state.drawio](../../models/practice-paper-state.drawio)
+- [✅] [models/plus-checkout-sequence.drawio](../../models/plus-checkout-sequence.drawio)
 
 ## Maksim Manokhin · System Architect & Database Designer
 
 - [✅] [docs/design/data-design.md](../design/data-design.md)
 - [✅] [docs/design/er-diagram.png](../design/er-diagram.png)
 - [✅] [docs/design/architecture.md](../design/architecture.md)
+- [✅] [docs/design/class-diagram.md](../design/class-diagram.md)
+- [✅] [docs/design/class-diagram.svg](../design/class-diagram.svg)
+- [✅] [models/class-diagram.drawio](../../models/class-diagram.drawio)
 
 ## Vladislav Zadunaev · Requirements Engineer & Quality Analyst
 
 - [✅] [docs/requirements/scope.md](../requirements/scope.md)
 - [✅] [docs/requirements/srs.md](../requirements/srs.md)
 - [✅] [docs/requirements/traceability-matrix.md](../requirements/traceability-matrix.md)
+- [✅] [docs/analysis/consistency-check.md](../analysis/consistency-check.md)
