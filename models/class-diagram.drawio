@@ -1,0 +1,198 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="class-diagram" name="HanziFlow design class diagram">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1260" pageHeight="771" connect="1" arrows="1" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="HanziFlow design class diagram" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=27;fontColor=#214e40;align=left;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="35" y="40" width="1190" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="40" y="120" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="DictionaryViewModel" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="46" y="129" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="+ search(query)&#10;+ openEntry(ref)&#10;+ saveWord(ref, setId)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="52" y="162" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="344" y="120" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="StudyController" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="129" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="+ startPractice(setRef, mode)&#10;+ submitAnswer(response)&#10;+ resumePaper(paperRef)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="356" y="162" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="648" y="120" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="LearningContent" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="654" y="129" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="+ findEntries(query)&#10;+ loadSet(ref)&#10;+ loadPaper(ref)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="660" y="162" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="952" y="120" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="LocalStudyStore" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="958" y="129" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="+ saveAttempt(attempt)&#10;+ loadSnapshot()&#10;+ queueAttempt(attemptId)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="964" y="162" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="40" y="326" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="StudySyncService" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="46" y="335" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="+ mergeSnapshot(snapshot)&#10;+ syncAttempts(attempts)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="52" y="368" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="344" y="326" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="LearnerProfile" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="335" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="userKey, telegramId [0..1]&#10;+ verifiedTelegramId()" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="356" y="368" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="648" y="326" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="TelegramAccountService" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="654" y="335" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="+ linkTelegram(credential, signedData)&#10;+ requireLinkedAccount(userKey)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="660" y="368" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="952" y="326" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="25" value="TelegramGateway" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="958" y="335" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="26" value="+ verifyMiniAppData(data)&#10;+ createStarsInvoice(order)&#10;+ validatePaymentUpdate(update)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="964" y="368" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="27" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="40" y="532" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="28" value="StudyRepository" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="46" y="541" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="29" value="+ upsertAttempt(userKey, attemptId)&#10;+ saveSnapshot(userKey, snapshot)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="52" y="574" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="30" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="344" y="532" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="31" value="DuelService" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="541" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="32" value="+ match(level, pace)&#10;+ joinFriendlyRoom(code)&#10;+ scoreRound(roomId)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="356" y="574" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="33" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="648" y="532" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="34" value="PlusService" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="654" y="541" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="35" value="+ createOrder(userKey)&#10;+ recordPayment(update)&#10;+ resolveAccess(telegramId)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="660" y="574" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="36" value="" style="rounded=1;arcSize=10;fillColor=#edf4ed;strokeColor=#92aa9b;" parent="1" vertex="1">
+          <mxGeometry x="952" y="532" width="260" height="131" as="geometry" />
+        </mxCell>
+        <mxCell id="37" value="PlusRepository" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=18;fontColor=#214e40;align=center;fontStyle=1;" parent="1" vertex="1">
+          <mxGeometry x="958" y="541" width="248" height="31" as="geometry" />
+        </mxCell>
+        <mxCell id="38" value="+ saveOrder(order)&#10;+ saveChargeOnce(charge)&#10;+ readEntitlement(telegramId)" style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=14;fontColor=#202e29;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="964" y="574" width="236" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="39" value="" style="edgeStyle=none;rounded=0;strokeColor=#396550;strokeWidth=2;endArrow=open;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="185" as="sourcePoint" />
+            <mxPoint x="344" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="40" value="" style="edgeStyle=none;rounded=0;strokeColor=#396550;strokeWidth=2;endArrow=open;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="604" y="185" as="sourcePoint" />
+            <mxPoint x="648" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="41" value="" style="edgeStyle=none;rounded=0;strokeColor=#396550;strokeWidth=2;endArrow=open;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="474" y="120" as="sourcePoint" />
+            <mxPoint x="1082" y="120" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="474" y="96" />
+              <mxPoint x="1082" y="96" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="42" value="" style="edgeStyle=none;rounded=0;strokeColor=#396550;strokeWidth=2;endArrow=open;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="457" as="sourcePoint" />
+            <mxPoint x="170" y="532" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="43" value="" style="edgeStyle=none;rounded=0;strokeColor=#396550;strokeWidth=2;endArrow=open;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="648" y="391" as="sourcePoint" />
+            <mxPoint x="604" y="391" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="44" value="" style="edgeStyle=none;rounded=0;strokeColor=#396550;strokeWidth=2;endArrow=open;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="908" y="391" as="sourcePoint" />
+            <mxPoint x="952" y="391" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="45" value="" style="edgeStyle=none;rounded=0;strokeColor=#396550;strokeWidth=2;endArrow=open;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="474" y="532" as="sourcePoint" />
+            <mxPoint x="778" y="457" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="474" y="494" />
+              <mxPoint x="778" y="494" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="46" value="" style="edgeStyle=none;rounded=0;strokeColor=#396550;strokeWidth=2;endArrow=open;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="778" y="532" as="sourcePoint" />
+            <mxPoint x="778" y="457" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="47" value="" style="edgeStyle=none;rounded=0;strokeColor=#396550;strokeWidth=2;endArrow=open;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="908" y="597" as="sourcePoint" />
+            <mxPoint x="952" y="597" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="48" value="" style="edgeStyle=none;rounded=0;strokeColor=#396550;strokeWidth=2;endArrow=open;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="908" y="558" as="sourcePoint" />
+            <mxPoint x="1082" y="457" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="924" y="558" />
+              <mxPoint x="924" y="492" />
+              <mxPoint x="1082" y="492" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="49" value="Dashed arrows show design dependencies. The domain model describes the business associations and their multiplicities." style="text;html=0;strokeColor=none;fillColor=none;spacing=0;verticalAlign=top;whiteSpace=wrap;fontSize=16;fontColor=#60766a;align=left;fontStyle=0;" parent="1" vertex="1">
+          <mxGeometry x="41" y="711" width="1175" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
